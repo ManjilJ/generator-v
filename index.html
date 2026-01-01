@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang=en><meta charset=UTF-8><title>The Comprehensive JavaScript Iteration Visualizer</title><link rel=stylesheet href=/generator-v/Visualizer_Generators.f72134ed.css><link rel=stylesheet href=/generator-v/Visualizer_Generators.9fc993c7.css><body>
+    <h1>The Comprehensive JavaScript Iteration Visualizer</h1>
+    <div class=controls-container>
+      <p>Select a chapter to begin the visualization:</p>
+      <div id=scenario-buttons>
+        <button data-scenario=part1>1. The Iterable Contract</button>
+        <button data-scenario=part2>2. Manual Iteration In Action</button>
+        <button data-scenario=part3>3. Solution: The Generator Function</button>
+        <button data-scenario=part4>4. Composability with yield*</button>
+        <button data-scenario=part5>5. Generators: Two-Way Data Flow</button>
+        <button data-scenario=part6>6. The Async Iterable Contract</button>
+        <button data-scenario=part7>7. Solution: The Async Generator</button>
+      </div>
+    </div>
+
+    <div class=app-wrapper>
+      <div class=box id=code-box>
+        <h2>Code Execution</h2>
+        <div id=line-highlighter></div>
+        <pre><code id=code-block class=language-js></code></pre>
+      </div>
+
+      <div class=box id=objects-box>
+        <h2>Live Execution Model</h2>
+        <div id=execution-container class=container>
+          <div class=container-title>Execution Context</div>
+        </div>
+        <hr>
+        <div id=objects-container class=container>
+          <div class=container-title>Live Objects &amp; Data</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="box narrator-box" id=narrator-box>
+      <h2 id=narrator-header>
+        Narrator <span style=font-size:xx-small>(Drag Elsewhere)</span>
+      </h2>
+      <div id=narrator-content>Select a chapter to begin...</div>
+      <div id=narrator-resize-handle></div>
+    </div>
+
+    <div class=box id=output-box>
+      <h2>DevTools Console</h2>
+      <div id=output-container class=container></div>
+    </div>
+
+    <svg id=svg-layer />
+
+    <script type=module src=/generator-v/Visualizer_Generators.67683356.js></script>
+  
